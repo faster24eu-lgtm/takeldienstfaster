@@ -7,10 +7,10 @@
   gtag('js', new Date());
   gtag('config', 'AW-18517785509');
   gtag('config', 'AW-10963026341');
-  gtag('config', 'AW-10963026341/Mhc0CO7U4fUcEKWDyuso', {phone_conversion_number: '03.375.67.37'});
-  // Conversion "Bel nu klik BE (03.375.67.37)": fires on every tap on the Belgian number, site-wide
+  gtag('config', 'AW-10963026341/Mhc0CO7U4fUcEKWDyuso', {phone_conversion_number: '0496 93 92 07'});
+  // Conversion "Bel nu klik BE (0496 93 92 07)": fires on every tap on the Belgian number, site-wide
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href^="tel:+3233756737"]');
+    var a = e.target.closest && e.target.closest('a[href^="tel:+32496939207"]');
     if (!a) return;
     gtag('event', 'conversion', {send_to: 'AW-18517785509/DIEBCLmYlaYdEKX3-_1E', transport_type: 'beacon'});
     gtag('event', 'conversion', {send_to: 'AW-10963026341/i8ihCMaJo4QdEKWDyuso', transport_type: 'beacon'});
@@ -37,5 +37,5 @@
 <meta name="twitter:image" content="https://takeldienst-depannage.com/assets/images/faster-warehouse.jpg">
 
 <style>@media(max-width:640px){.section-head{flex-direction:column;align-items:flex-start}.section-head p{max-width:none}}h1{overflow-wrap:anywhere;hyphens:auto}h2,h3,summary{overflow-wrap:break-word;hyphens:auto}</style>
-</head><body><main class="wrap"><span class="mark">FASTER DEPANNAGE / TAKELDIENST</span><div class="card"><h1>Zapytanie <span class="accent">otrzymane.</span></h1><p>Dziękujemy. Państwa zapytanie zostało przekazane. Faster skontaktuje się z Państwem jak najszybciej.</p><div class="actions"><a href="../">Powrót do Faster</a><a class="alt" href="tel:+3233756737">Zadzwoń 03.375.67.37</a></div></div></main><script src="/assets/js/faster-track.js" defer></script>
+</head><body><main class="wrap"><span class="mark">FASTER DEPANNAGE / TAKELDIENST</span><div class="card"><h1>Zapytanie <span class="accent">otrzymane.</span></h1><p>Dziękujemy. Państwa zapytanie zostało przekazane. Faster skontaktuje się z Państwem jak najszybciej.</p><div class="actions"><a href="../">Powrót do Faster</a><a class="alt" href="tel:+32496939207">Zadzwoń 0496 93 92 07</a></div></div></main><script src="/assets/js/faster-track.js" defer></script>
 </body></html>

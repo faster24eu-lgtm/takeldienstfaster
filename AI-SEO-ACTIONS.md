@@ -3,7 +3,7 @@
 These steps need logins to Google, Microsoft or other accounts. Claude could not do them from the code. Change log: `SEO-NOTES.md` V12.
 
 ## 1. Google Business Profile (biggest effect on Maps and "takeldienst Hoboken")
-- Check that name, phone (03 375 67 37), website (https://takeldienst-depannage.com/) and category match the site exactly. Main category: "Takeldienst" (Towing service). Extra: "Pechhulpdienst" (Roadside assistance service), "Autotransport" if offered.
+- Check that name, phone (0496 93 92 07), website (https://takeldienst-depannage.com/) and category match the site exactly. Main category: "Takeldienst" (Towing service). Extra: "Pechhulpdienst" (Roadside assistance service), "Autotransport" if offered.
 - Set the profile as a **service-area business**. Add service areas: Antwerpen, Hoboken, Wilrijk, Berchem, Deurne, Merksem, Mortsel, Edegem, Kontich, Boom, Hemiksem, Aartselaar. Hide the street address if customers cannot visit it.
 - Hours: open 24 hours, 7 days.
 - Add the services (pechverhelping, takelen, transport niet-rijdende wagens, bestelwagens, internationaal) and recent photos of the truck at work.
